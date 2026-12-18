@@ -13,9 +13,9 @@
 
 I'm a Registered Nurse whose path into healthcare has been anything but linear, from math and biology to nursing and now health informatics. As part of my hospital's Nursing Informatics team, I see firsthand how technology shapes care at the bedside, which is why I'm curious about putting AI to work safely in real care settings.
 
-- 🌸 Master of Health Informatics @ University of Toronto
-- 🌸 Currently learning: HL7 FHIR, SQL and AI in healthcare
-- 🌸 I also build fun side projects outside of healthcare
+🌸 Master of Health Informatics @ University of Toronto<br>
+🌸 Currently learning: HL7 FHIR, SQL and AI in healthcare<br>
+🌸 I also build fun side projects outside of healthcare
 
 <p>
   Want to chat? Come say hi on
