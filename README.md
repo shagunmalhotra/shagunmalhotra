@@ -19,7 +19,7 @@ I'm a Registered Nurse whose path into healthcare has been anything but linear, 
 
 <p>
   Want to chat? Come say hi on
-  <a href="https://www.linkedin.com/in/shagun-malhotra-5559b0256"><img src="assets/linkedin.svg" height="28" alt="LinkedIn" align="absmiddle"></a>
+  <a href="https://www.linkedin.com/in/shagun-malhotra-5559b0256"><img src="assets/linkedin-v2.svg" height="28" alt="LinkedIn" align="absmiddle"></a>
 </p>
 
 <picture>
